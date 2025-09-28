@@ -1,0 +1,11 @@
+﻿{
+  "name": "KROOT Coin",
+  "symbol": "KROOT",
+  "description": "Empress Kiara’s meme coin of Krootabulon.",
+  "image": "https://raw.githubusercontent.com/KROOTcoin/kroot-assets/main/kroot-256.png",
+  "extensions": {
+    "website": "https://krootcoin.xyz",
+    "twitter": "https://x.com/yourhandle",
+    "telegram": "https://t.me/yourgroup"
+  }
+}
